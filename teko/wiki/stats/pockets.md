@@ -155,6 +155,20 @@ header_buttons_row_2:
     </tr></thead>
     <tbody>
       <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Lucky Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">9</td>
+        <td style="text-align: center; padding: 10px 30px;">1</td>
+        <td style="text-align: center; padding: 10px 30px;">8</td>
+        <td style="text-align: center; padding: 10px 30px;">11,1%</td>
+      </tr>
+      <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Chosen Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">9</td>
+        <td style="text-align: center; padding: 10px 30px;">1</td>
+        <td style="text-align: center; padding: 10px 30px;">8</td>
+        <td style="text-align: center; padding: 10px 30px;">11,1%</td>
+      </tr>
+      <tr>
         <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Hacker Pocket</strong></td>
         <td style="text-align: center; padding: 10px 30px;">8</td>
         <td style="text-align: center; padding: 10px 30px;">2</td>
@@ -167,20 +181,6 @@ header_buttons_row_2:
         <td style="text-align: center; padding: 10px 30px;">4</td>
         <td style="text-align: center; padding: 10px 30px;">4</td>
         <td style="text-align: center; padding: 10px 30px;">50,0%</td>
-      </tr>
-      <tr>
-        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Lucky Pocket</strong></td>
-        <td style="text-align: center; padding: 10px 30px;">8</td>
-        <td style="text-align: center; padding: 10px 30px;">1</td>
-        <td style="text-align: center; padding: 10px 30px;">7</td>
-        <td style="text-align: center; padding: 10px 30px;">12,5%</td>
-      </tr>
-      <tr>
-        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Chosen Pocket</strong></td>
-        <td style="text-align: center; padding: 10px 30px;">8</td>
-        <td style="text-align: center; padding: 10px 30px;">1</td>
-        <td style="text-align: center; padding: 10px 30px;">7</td>
-        <td style="text-align: center; padding: 10px 30px;">12,5%</td>
       </tr>
       <tr>
         <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Jean Pocket</strong></td>
@@ -217,6 +217,13 @@ header_buttons_row_2:
         <td style="text-align: center; padding: 10px 30px;">1</td>
         <td style="text-align: center; padding: 10px 30px;">0,0%</td>
       </tr>
+      <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Forbidden Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">1</td>
+        <td style="text-align: center; padding: 10px 30px;">0</td>
+        <td style="text-align: center; padding: 10px 30px;">1</td>
+        <td style="text-align: center; padding: 10px 30px;">0,0%</td>
+      </tr>
     </tbody>
   </table>
 </div>
@@ -234,6 +241,22 @@ header_buttons_row_2:
     </tr></thead>
     <tbody>
       <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Lucky Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">0%</td>
+        <td style="text-align: center; padding: 10px 30px;">0%</td>
+        <td style="text-align: center; padding: 10px 30px;">14%</td>
+      </tr>
+      <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Chosen Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">0%</td>
+        <td style="text-align: center; padding: 10px 30px;">13%</td>
+      </tr>
+      <tr>
         <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Hacker Pocket</strong></td>
         <td style="text-align: center; padding: 10px 30px;">-</td>
         <td style="text-align: center; padding: 10px 30px;">0%</td>
@@ -248,22 +271,6 @@ header_buttons_row_2:
         <td style="text-align: center; padding: 10px 30px;">50%</td>
         <td style="text-align: center; padding: 10px 30px;">50%</td>
         <td style="text-align: center; padding: 10px 30px;">-</td>
-      </tr>
-      <tr>
-        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Lucky Pocket</strong></td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">0%</td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">14%</td>
-      </tr>
-      <tr>
-        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Chosen Pocket</strong></td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">-</td>
-        <td style="text-align: center; padding: 10px 30px;">13%</td>
       </tr>
       <tr>
         <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Jean Pocket</strong></td>
@@ -304,6 +311,14 @@ header_buttons_row_2:
         <td style="text-align: center; padding: 10px 30px;">0%</td>
         <td style="text-align: center; padding: 10px 30px;">-</td>
         <td style="text-align: center; padding: 10px 30px;">-</td>
+      </tr>
+      <tr>
+        <td style="text-align: center; padding: 10px 30px; max-width: 250px; white-space: normal; word-wrap: break-word;"><strong>Forbidden Pocket</strong></td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">-</td>
+        <td style="text-align: center; padding: 10px 30px;">0%</td>
       </tr>
     </tbody>
   </table>
